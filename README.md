@@ -2,6 +2,8 @@
 
 **0.1.8 · Windows x64 · RDR2 1.0.1491.50 · Story Mode**
 
+Download: [Nexus Mods](https://www.nexusmods.com/reddeadredemption2/mods/12627)
+
 Play blackjack in Van Horn, Rhodes and Blackwater. The saloons raise the stakes at night. Sit down before the change and you keep your original buy-in and chip values until you leave.
 
 ## Table stakes
