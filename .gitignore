@@ -1,0 +1,16 @@
+/build/
+/out/
+/dist/
+/.vs/
+*.user
+*.log
+*.asi
+*.pdb
+*.zip
+
+# Local trailer renders and private vocal material
+/branding/trailer/exports/
+/branding/trailer/voice/inbox/
+/branding/**/*.wav
+/branding/**/__pycache__/
+/branding/cut2/*.mp4
